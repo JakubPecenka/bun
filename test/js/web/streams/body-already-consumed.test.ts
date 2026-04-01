@@ -1,4 +1,4 @@
-import { test, expect } from "bun:test";
+import { expect, test } from "bun:test";
 
 test("ReadableStream.text() on consumed Response body throws instead of crashing", async () => {
   const resp = new Response("Hello");
